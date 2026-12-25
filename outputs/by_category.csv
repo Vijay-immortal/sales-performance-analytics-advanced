@@ -1,0 +1,10 @@
+category,sub_category,sales,profit,margin_pct,avg_discount
+Technology,Phones,19298807.0,2917860.0,15.12,0.175
+Technology,Copiers,18985571.0,2857758.0,15.05,0.175
+Technology,Accessories,18771083.0,2845037.0,15.16,0.175
+Furniture,Bookcases,25378847.0,2311226.0,9.11,0.174
+Furniture,Chairs,25541227.0,2303023.0,9.02,0.174
+Furniture,Tables,25063334.0,2253594.0,8.99,0.176
+Office Supplies,Binders,5012183.0,956699.0,19.09,0.174
+Office Supplies,Paper,4992418.0,950949.0,19.05,0.175
+Office Supplies,Storage,4950151.0,949904.0,19.19,0.174

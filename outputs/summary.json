@@ -1,0 +1,73 @@
+{
+  "data": "SEEDED SYNTHETIC Superstore-style order lines",
+  "kpi": {
+    "lines": 120000,
+    "sales": 147993621.0,
+    "profit": 18346048.0,
+    "margin_pct": 12.4,
+    "avg_discount": 0.175
+  },
+  "by_region": [
+    {
+      "region": "West",
+      "sales": 46477978.0,
+      "profit": 5806100.0,
+      "margin_pct": 12.49
+    },
+    {
+      "region": "East",
+      "sales": 44850196.0,
+      "profit": 5527200.0,
+      "margin_pct": 12.32
+    },
+    {
+      "region": "Central",
+      "sales": 33082143.0,
+      "profit": 4076238.0,
+      "margin_pct": 12.32
+    },
+    {
+      "region": "South",
+      "sales": 23583304.0,
+      "profit": 2936510.0,
+      "margin_pct": 12.45
+    }
+  ],
+  "discount_bands": [
+    {
+      "band": "0%",
+      "lines": 2,
+      "margin_pct": 33.83,
+      "loss_line_pct": 0.0
+    },
+    {
+      "band": "1-10%",
+      "lines": 32054,
+      "margin_pct": 17.89,
+      "loss_line_pct": 0.1
+    },
+    {
+      "band": "11-20%",
+      "lines": 45073,
+      "margin_pct": 13.22,
+      "loss_line_pct": 1.0
+    },
+    {
+      "band": "21-35%",
+      "lines": 35481,
+      "margin_pct": 7.07,
+      "loss_line_pct": 9.0
+    },
+    {
+      "band": "36%+",
+      "lines": 7390,
+      "margin_pct": -0.61,
+      "loss_line_pct": 39.4
+    }
+  ],
+  "forecast": {
+    "holdout_months": 6,
+    "model_mape_pct": 3.04,
+    "seasonal_naive_mape_pct": 4.32
+  }
+}
